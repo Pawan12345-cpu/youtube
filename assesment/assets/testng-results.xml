@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-21T16:56:04Z" name="Test Suite for Buildout" finished-at="2026-05-21T16:57:17Z" duration-ms="72685">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T16:56:04Z" name="Test Cases for Buildout" finished-at="2026-05-21T16:57:17Z" duration-ms="72685">
+      <class name="demo.TestCases">
+        <test-method is-config="true" signature="setup()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:26:04Z" name="setup" finished-at="2026-05-21T22:26:06Z" duration-ms="2061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:26:06Z" name="testCase01" finished-at="2026-05-21T22:26:27Z" duration-ms="20843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase01 -->
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:26:27Z" name="testCase02" finished-at="2026-05-21T22:26:38Z" duration-ms="11221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase02 -->
+        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:26:38Z" name="testCase03" finished-at="2026-05-21T22:26:51Z" duration-ms="12290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase03 -->
+        <test-method signature="testCase04()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:26:51Z" name="testCase04" finished-at="2026-05-21T22:26:59Z" duration-ms="8660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase04 -->
+        <test-method signature="testCase05()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:26:59Z" name="testCase05" finished-at="2026-05-21T22:27:16Z" duration-ms="17021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase05 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:demo.TestCases@39655d3e]" started-at="2026-05-21T22:27:16Z" name="teardown" finished-at="2026-05-21T22:27:17Z" duration-ms="577" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- demo.TestCases -->
+    </test> <!-- Test Cases for Buildout -->
+  </suite> <!-- Test Suite for Buildout -->
+</testng-results>
